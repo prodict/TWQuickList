@@ -1,0 +1,11 @@
+# Falls das Addon im Spiel als "veraltet" angezeigt wird:
+# /dump select(4, GetBuildInfo())  ->  Zahl unten bei Interface eintragen.
+## Interface: 120100
+## Title: TWQuickList
+# Naechste Zeile einkommentieren und Namen eintragen - erscheint in der Addon-Liste:
+# ## Author: DeinName
+## Notes: Ein-Klick-Listing fuer wiederkehrende LFG-Gruppen.
+## Version: 2.1
+## SavedVariables: TWQuickListDB
+
+TWQuickList.lua
