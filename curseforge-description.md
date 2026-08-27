@@ -7,7 +7,10 @@ CurseForge erwartet die Beschreibung auf Englisch. Text unten einfach kopieren.
 One-click group listing for the Premade Group Finder, bulk-invite all applicants
 (cross-faction included), and an instance-per-hour tracker.
 
-**Category:** Group Finder / Guild
+**Main category:** Chat & Communication
+(Es gibt keine Kategorie "Group Finder". Premade Groups Filter, das
+nächstverwandte Addon, steht ebenfalls unter Chat & Communication.)
+**Additional categories:** leer lassen, oder Guild / Miscellaneous falls angeboten
 **License:** All Rights Reserved (oder MIT, wenn du erlauben willst, dass andere
 den Code weiterverwenden)
 
