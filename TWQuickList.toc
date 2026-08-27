@@ -7,5 +7,9 @@
 ## Notes: Ein-Klick-Listing fuer wiederkehrende LFG-Gruppen.
 ## Version: 2.1
 ## SavedVariables: TWQuickListDB
+# Nach der Freigabe auf CurseForge: Raute entfernen und die Projekt-ID eintragen.
+# Sie steht auf der Addon-Seite in der Box "About Project". Der Packager laedt
+# damit kuenftige Versionen automatisch dorthin hoch.
+# ## X-Curse-Project-ID: 000000
 
 TWQuickList.lua
