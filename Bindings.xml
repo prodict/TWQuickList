@@ -1,0 +1,11 @@
+<Bindings>
+	<Binding name="TWQUICKLIST_WARN1" header="TWQUICKLIST">
+		TWQuickList_Warn(1)
+	</Binding>
+	<Binding name="TWQUICKLIST_WARN2">
+		TWQuickList_Warn(2)
+	</Binding>
+	<Binding name="TWQUICKLIST_WARN3">
+		TWQuickList_Warn(3)
+	</Binding>
+</Bindings>

@@ -27,7 +27,7 @@ $text = $text -replace '(?m)^## Version:.*$', "## Version: $Version"
 Write-Host "Version auf $Version gesetzt." -ForegroundColor Green
 
 # --- Auslieferbare Dateien ----------------------------------------------------
-$ship = @('TWQuickList.toc', 'TWQuickList.lua', 'README.md', 'CHANGELOG.md')
+$ship = @('TWQuickList.toc', 'TWQuickList.lua', 'Bindings.xml', 'README.md', 'CHANGELOG.md')
 
 # --- Ins Spiel kopieren -------------------------------------------------------
 if (Test-Path $game) {
